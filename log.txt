@@ -1,0 +1,47 @@
+28-10-2025 10:13:05 - Tentativo di login per utente: admin
+28-10-2025 10:13:16 - Tentativo di login per utente: dwadwa
+28-10-2025 10:13:18 - Tentativo di login per utente: dwadwa
+28-10-2025 10:27:09 - Tentativo di login per utente: dwada
+2025-10-28 10:27:09 - Tentativo di set cookie per utente: dwada
+2025-10-28 10:27:091
+28-10-2025 10:32:06 - Tentativo di login per utente: den
+2025-10-28 10:32:06 - Login effettuato per utente: den
+2025-10-28 10:32:061
+28-10-2025 10:32:48 - Tentativo di login per utente: was
+2025-10-28 10:32:48 - Login effettuato per utente: was
+2025-10-28 10:32:481
+28-10-2025 10:37:14 - Tentativo di login per utente: testuser
+2025-10-28 10:37:14 - Login effettuato per utente: testuser
+2025-10-28 10:37:141
+2025-10-28 10:37:141
+2025-10-28 10:37:141
+28-10-2025 10:44:36 - Tentativo di login per utente: dwa
+28-10-2025 10:44:44 - Tentativo di login per utente: test
+2025-10-28 10:44:44 - Login effettuato per utente: test
+28-10-2025 10:52:53 - Tentativo di login per utente: dwa
+2025-10-28 10:52:53 - Login effettuato per utente: dwa
+28-10-2025 10:53:17 - Tentativo di login per utente: test
+2025-10-28 10:53:17 - Login effettuato per utente: test
+28-10-2025 11:16:18 - Tentativo di login per utente: admin
+28-10-2025 11:16:28 - Tentativo di login per utente: test
+2025-10-28 11:16:28 - Login effettuato per utente: test
+28-10-2025 11:45:13 - Tentativo di login per utente: test
+2025-10-28 11:45:13 - Login effettuato per utente: test
+28-10-2025 11:55:36 - Tentativo di login per utente: admin
+28-10-2025 11:55:40 - Tentativo di login per utente: test
+2025-10-28 11:55:40 - Login effettuato per utente: test
+06-11-2025 09:13:32 - Tentativo di login per utente: test
+2025-11-06 09:13:32 - Login effettuato per utente: test
+06-11-2025 09:19:49 - Tentativo di login per utente: denis
+06-11-2025 09:19:53 - Tentativo di login per utente: test
+2025-11-06 09:19:53 - Login effettuato per utente: test
+06-11-2025 09:47:43 - Tentativo di login per utente: denis
+06-11-2025 09:47:56 - Tentativo di login per utente: denis
+2025-11-06 09:47:56 - Login effettuato per utente: denis
+06-11-2025 09:48:20 - Tentativo di login per utente: dwa
+06-11-2025 09:48:35 - Tentativo di login per utente: dwadadwasa
+2025-11-06 09:48:35 - Login effettuato per utente: dwadadwasa
+06-11-2025 09:55:23 - Tentativo di login per utente: denis
+2025-11-06 09:55:24 - Login effettuato per utente: denis
+06-11-2025 10:26:04 - Tentativo di login per utente: denis
+2025-11-06 10:26:04 - Login effettuato per utente: denis
